@@ -1,0 +1,19 @@
+# ---- ESP-IDF build artifacts ----
+esp32-uac-mic/build/
+esp32-uac-mic/managed_components/
+esp32-uac-mic/sdkconfig
+esp32-uac-mic/sdkconfig.old
+esp32-uac-mic/ref/
+
+# ---- Python (mac-stt) ----
+mac-stt/.venv/
+mac-stt/__pycache__/
+mac-stt/*.log
+__pycache__/
+*.pyc
+
+# ---- Agent / workspace memory (do not publish) ----
+.workbuddy/
+
+# ---- OS ----
+.DS_Store

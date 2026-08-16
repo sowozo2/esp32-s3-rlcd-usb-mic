@@ -1,0 +1,7 @@
+dependencies:
+  # usb_device_uac is vendored locally under components/usb_device_uac
+  # (it is not published to the Component Manager registry).
+  espressif/tinyusb:
+    version: "^0.19.0~3"
+  espressif/cmake_utilities:
+    version: "*"

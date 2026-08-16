@@ -1,0 +1,19 @@
+# USB Audio Class device configuration (esp32_uac_mic)
+# These map to the usb_device_uac component's Kconfig options.
+CONFIG_UAC_SAMPLE_RATE=48000
+CONFIG_UAC_SPEAKER_CHANNEL_NUM=0
+CONFIG_UAC_MIC_CHANNEL_NUM=2
+CONFIG_UAC_MIC_INTERVAL_MS=10
+CONFIG_UAC_SPK_INTERVAL_MS=1
+CONFIG_UAC_SUPPORT_MACOS=y
+
+# Give the main task a bit more stack (I2C + I2S + UAC).
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=32768
+
+# This firmware is a pure USB audio device — no WiFi/BT/Thread needed.
+# Disabling these avoids the large prebuilt submodule libs (esp_wifi/lib,
+# openthread/lib) that weren't fetched (network) and are unused here.
+CONFIG_ESP_WIFI_ENABLED=n
+CONFIG_BT_ENABLED=n
+CONFIG_OPENTHREAD_ENABLED=n
+CONFIG_ESP_COEX_ENABLED=n

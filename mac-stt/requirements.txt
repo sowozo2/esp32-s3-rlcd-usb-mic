@@ -1,0 +1,8 @@
+# Mac speech-to-text dependencies
+# sounddevice needs PortAudio:  brew install portaudio
+sounddevice>=0.4.6
+# faster-whisper pulls in ctranslate2 + onnxruntime (no PyTorch needed)
+faster-whisper>=1.0.0
+# optional, better VAD; if missing the app falls back to energy detection
+webrtcvad>=2.0.10
+numpy>=1.24
